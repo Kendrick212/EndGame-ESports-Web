@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>End Game ESports — Africa's Premier Gaming Community</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200;12..96,300;12..96,400;12..96,500;12..96,600;12..96,700;12..96,800&family=DM+Sans:ital,wght@0,400;0,500;0,600;0,700;1,500&family=Caveat:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=6">
+</head>
+<body>
+
+<div class="page">
+
+  <!-- NAV -->
+  <nav class="nav">
+    <div class="brand">
+      <div class="brand-mark">
+        <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="crest" x1="0" y1="0" x2="36" y2="36" gradientUnits="userSpaceOnUse">
+              <stop offset="0" stop-color="#00D1FF"/>
+              <stop offset="1" stop-color="#5651ED"/>
+            </linearGradient>
+          </defs>
+          <path d="M18 3 L33 30 L3 30 Z" stroke="url(#crest)" stroke-width="2" fill="none"/>
+          <path d="M18 12 L27 27 L9 27 Z" fill="url(#crest)"/>
+        </svg>
+      </div>
+      <div class="brand-name">
+        <span class="top">END GAME</span>
+        <span class="sub">ESPORTS</span>
+      </div>
+    </div>
+    <div class="nav-links">
+      <a href="#">Home</a>
+      <a href="#events">Events</a>
+      <a href="#news">News</a>
+      <a href="#">Teams</a>
+      <a href="#">Shop</a>
+    </div>
+    <div class="nav-right">
+      <div class="live-pill"><span class="live-dot"></span>342 online</div>
+      <button class="btn btn-primary btn-sm">Join Now →</button>
+      <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <a href="#" class="mm-item" data-text="Home"><span class="num">01</span>Home</a>
+    <a href="#events" class="mm-item" data-text="Events"><span class="num">02</span>Events</a>
+    <a href="#news" class="mm-item" data-text="News"><span class="num">03</span>News</a>
+    <a href="#" class="mm-item" data-text="Teams"><span class="num">04</span>Teams</a>
+    <a href="#" class="mm-item" data-text="Shop"><span class="num">05</span>Shop</a>
+    <div class="mm-footer">
+      <div class="live-pill"><span class="live-dot"></span>342 online</div>
+      <span>JOIN FREE →</span>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const btn = document.getElementById('hamburger');
+      const menu = document.getElementById('mobileMenu');
+      btn.addEventListener('click', function () {
+        const open = menu.classList.toggle('open');
+        btn.classList.toggle('open', open);
+        btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+        menu.setAttribute('aria-hidden', open ? 'false' : 'true');
+        document.body.style.overflow = open ? 'hidden' : '';
+      });
+      menu.querySelectorAll('.mm-item').forEach(function (a) {
+        a.addEventListener('click', function () {
+          menu.classList.remove('open');
+          btn.classList.remove('open');
+          btn.setAttribute('aria-expanded', 'false');
+          menu.setAttribute('aria-hidden', 'true');
+          document.body.style.overflow = '';
+        });
+      });
+    })();
+  </script>
+
+  <!-- HERO: Centered type -->
+  <section class="hero container" data-screen-label="01 Hero">
+    <div class="hero-banner">
+      <span class="dot"></span>
+      AFRICA'S PREMIER GAMING COMMUNITY
+      <span class="dot"></span>
+    </div>
+    <h1 class="display">
+      <span class="line">Where Legends</span>
+      <span class="line"><em>are forged.</em></span>
+    </h1>
+    <p class="hero-sub">
+      Compete. Connect. Conquer. Join thousands of gamers across the continent in tournaments, scrims &amp; showdowns — from Lagos to Cape Town.
+    </p>
+    <div class="hero-cta">
+      <button class="btn btn-primary btn-lg">Join the community →</button>
+      <button class="btn btn-ghost btn-lg">▶ Watch trailer</button>
+    </div>
+    <div class="hero-stats">
+      <div class="stat"><div class="num">12<em>K+</em></div><div class="lbl">Active members</div></div>
+      <div class="stat"><div class="num">240</div><div class="lbl">Tournaments run</div></div>
+      <div class="stat"><div class="num">15</div><div class="lbl">Countries</div></div>
+      <div class="stat"><div class="num">₦2<em>M</em></div><div class="lbl">Awarded in '25</div></div>
+    </div>
+  </section>
+
+  <!-- MARQUEE STRIP -->
+  <div class="strip" aria-hidden="true">
+    <div class="strip-track">
+      <span>FC 25</span><span>VALORANT</span><span>TEKKEN 8</span><span>COD MOBILE</span><span>STREET FIGHTER 6</span><span>APEX LEGENDS</span><span>FORTNITE</span>
+      <span>FC 25</span><span>VALORANT</span><span>TEKKEN 8</span><span>COD MOBILE</span><span>STREET FIGHTER 6</span><span>APEX LEGENDS</span><span>FORTNITE</span>
+    </div>
+  </div>
+
+  <!-- WHY JOIN US -->
+  <section id="why" class="container" data-screen-label="02 Why Join Us">
+    <div class="why-head">
+      <div>
+        <div class="eyebrow">§02 — Why Join Us</div>
+        <h2 class="h2">Why you'll <em>stay.</em></h2>
+      </div>
+      <p class="why-intro">
+        Six reasons End Game isn't just a community — it's where your game gets taken seriously, your squad gets built, and your next opponent is already online.
+      </p>
+    </div>
+
+    <div class="why-grid">
+      <div class="why-card">
+        <div class="why-num">01</div>
+        <h3 class="why-title">Compete</h3>
+        <p class="why-desc">Daily tournaments across FC 25, Valorant, COD, Tekken &amp; more. Ranked ladders with real stakes.</p>
+        <div class="why-arrow">↗</div>
+      </div>
+      <div class="why-card">
+        <div class="why-num">02</div>
+        <h3 class="why-title">Connect</h3>
+        <p class="why-desc">Find your squad. 12K+ members, 15 countries, 1 unified community built on Discord and IRL meetups.</p>
+        <div class="why-arrow">↗</div>
+      </div>
+      <div class="why-card">
+        <div class="why-num">03</div>
+        <h3 class="why-title">Earn</h3>
+        <p class="why-desc">Prize pools, sponsorships, and clear pathways into pro rosters. Talent gets paid here.</p>
+        <div class="why-arrow">↗</div>
+      </div>
+      <div class="why-card">
+        <div class="why-num">04</div>
+        <h3 class="why-title">Learn</h3>
+        <p class="why-desc">Coaching sessions, VOD reviews, and playbooks from the continent's top-ranked players.</p>
+        <div class="why-arrow">↗</div>
+      </div>
+      <div class="why-card">
+        <div class="why-num">05</div>
+        <h3 class="why-title">Stream</h3>
+        <p class="why-desc">Broadcast your matches to our combined audience of 200K+ viewers across YouTube &amp; Twitch.</p>
+        <div class="why-arrow">↗</div>
+      </div>
+      <div class="why-card">
+        <div class="why-num">06</div>
+        <h3 class="why-title">Belong</h3>
+        <p class="why-desc">Built by gamers, for gamers. Zero tolerance for toxicity — maximum respect for the grind.</p>
+        <div class="why-arrow">↗</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EVENTS: Featured + list -->
+  <section id="events" class="container" data-screen-label="03 Upcoming Events">
+    <div class="events-head">
+      <div>
+        <div class="eyebrow">§03 — Upcoming Events</div>
+        <h2 class="h2">Next <em>drops.</em></h2>
+      </div>
+      <div class="filters">
+        <button class="filter active">All</button>
+        <button class="filter">Tournaments</button>
+        <button class="filter">Meetups</button>
+        <button class="filter">Streams</button>
+      </div>
+    </div>
+
+    <div class="events-layout">
+      <!-- Featured -->
+      <article class="featured">
+        <div class="featured-media">
+          <div class="featured-badge">◆ FLAGSHIP</div>
+        </div>
+        <div class="featured-body">
+          <div class="featured-eyebrow">MAY 04 · LAGOS · ONLINE + LIVE</div>
+          <h3 class="featured-title">Lagos Clash<br/><em>FC25 Open.</em></h3>
+          <p class="featured-desc">
+            128 players. One bracket. ₦500,000 prize pool. The continent's deepest FC 25 field locks in at the Eko Convention Centre. Registration closes in 72 hours.
+          </p>
+        </div>
+        <div class="featured-meta">
+          <div class="meta-item"><div class="k">Spots</div><div class="v">64 / 128</div></div>
+          <div class="meta-item"><div class="k">Format</div><div class="v">Double Elim</div></div>
+          <div class="meta-item"><div class="k">Prize Pool</div><div class="v">₦500K</div></div>
+          <button class="btn btn-primary">Register →</button>
+        </div>
+      </article>
+
+      <!-- Up next list -->
+      <div>
+        <div class="upnext-label">◆ Up next</div>
+        <div class="ev-list">
+          <a href="#" class="ev-row">
+            <div class="ev-date"><div class="m">MAY</div><div class="d">11</div></div>
+            <div class="ev-info">
+              <div class="t">Valorant Continental Cup</div>
+              <div class="s">VALORANT · 32/32 · ONLINE</div>
+            </div>
+            <div class="ev-prize">$5,000</div>
+          </a>
+          <a href="#" class="ev-row">
+            <div class="ev-date"><div class="m">MAY</div><div class="d">18</div></div>
+            <div class="ev-info">
+              <div class="t">Nairobi Throwdown</div>
+              <div class="s">TEKKEN 8 · 48/64 · LIVE</div>
+            </div>
+            <div class="ev-prize">₦250K</div>
+          </a>
+          <a href="#" class="ev-row">
+            <div class="ev-date"><div class="m">MAY</div><div class="d">25</div></div>
+            <div class="ev-info">
+              <div class="t">COD Pan-African</div>
+              <div class="s">COD MOBILE · 12/32 · ONLINE</div>
+            </div>
+            <div class="ev-prize">$3,000</div>
+          </a>
+          <a href="#" class="ev-row">
+            <div class="ev-date"><div class="m">JUN</div><div class="d">01</div></div>
+            <div class="ev-info">
+              <div class="t">Cape Town Showdown</div>
+              <div class="s">STREET FIGHTER 6 · 22/48 · LIVE</div>
+            </div>
+            <div class="ev-prize">R40K</div>
+          </a>
+        </div>
+        <a href="#" class="see-all">See full schedule →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS: Magazine -->
+  <section id="news" class="container" data-screen-label="04 News">
+    <div class="section-head">
+      <div>
+        <div class="eyebrow">§04 — News</div>
+        <h2 class="h2">The <em>feed.</em></h2>
+      </div>
+      <button class="btn btn-ghost btn-sm">All stories →</button>
+    </div>
+
+    <div class="news-layout">
+      <!-- Hero story -->
+      <a href="#" class="news-hero">
+        <div class="news-hero-media"></div>
+        <div class="news-hero-body">
+          <div class="news-meta">
+            <span>◆ Tournament</span>
+            <span class="sep">/</span>
+            <span>Apr 19, 2026</span>
+            <span class="sep">/</span>
+            <span>6 min read</span>
+          </div>
+          <h3 class="news-title">ShadowFang takes the crown at the Cape Town Major.</h3>
+          <p class="news-excerpt">
+            A three-set grand final upsets the bracket favorite — and sets up a mouth-watering rematch at the Lagos Clash next month. Inside the play-by-play, the locker room, and what it means for the continental rankings.
+          </p>
+          <div class="news-byline">
+            <span>BY ADANNA OKAFOR</span>
+            <span>READ →</span>
+          </div>
+        </div>
+      </a>
+
+      <!-- Side stories -->
+      <div class="news-side">
+        <a href="#" class="news-row">
+          <div class="news-row-media"><span>COACHING</span></div>
+          <div>
+            <div class="news-row-tag">Community</div>
+            <div class="news-row-title">New coaching program launches in Nairobi hub</div>
+            <div class="news-row-date">APR 15 · 4 MIN</div>
+          </div>
+        </a>
+        <a href="#" class="news-row">
+          <div class="news-row-media"><span>ROSTER</span></div>
+          <div>
+            <div class="news-row-tag">Signings</div>
+            <div class="news-row-title">End Game signs three new Valorant rosters</div>
+            <div class="news-row-date">APR 12 · 3 MIN</div>
+          </div>
+        </a>
+        <a href="#" class="news-row">
+          <div class="news-row-media"><span>CULTURE</span></div>
+          <div>
+            <div class="news-row-tag">Culture</div>
+            <div class="news-row-title">How African gamers are reshaping esports globally</div>
+            <div class="news-row-date">APR 08 · 8 MIN</div>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Wordmark band (typographic break) -->
+  <div class="wordmark-band">END GAME<span class="slash">competitively united</span>END GAME</div>
+
+  <!-- CTA: Signup card -->
+  <section class="cta-section" data-screen-label="05 CTA">
+    <div class="cta-card">
+      <div>
+        <div class="eyebrow">§05 — Join the community</div>
+        <h2 class="cta-title">Drop your<br/><em>gamertag.</em></h2>
+        <p class="cta-desc">
+          Get your weekly drop: tournament invites, roster news, coaching slots, and hype clips — straight to your inbox. Free forever.
+        </p>
+      </div>
+      <form class="cta-form" onsubmit="event.preventDefault(); alert('You are in. Check your inbox.')">
+        <div class="field">
+          <div class="field-label">Gamertag</div>
+          <input type="text" placeholder="e.g. ShadowFang247" />
+        </div>
+        <div class="field">
+          <div class="field-label">Email</div>
+          <input type="email" placeholder="you@domain.com" />
+        </div>
+        <div class="field">
+          <div class="field-label">Main game</div>
+          <input type="text" placeholder="FC 25 · Valorant · Tekken …" />
+        </div>
+        <button type="submit" class="btn btn-primary btn-lg">Enter the arena →</button>
+        <div class="cta-terms">No spam. Unsubscribe anytime.</div>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="brand">
+            <div class="brand-mark">
+              <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <linearGradient id="crest2" x1="0" y1="0" x2="36" y2="36" gradientUnits="userSpaceOnUse">
+                    <stop offset="0" stop-color="#00D1FF"/>
+                    <stop offset="1" stop-color="#5651ED"/>
+                  </linearGradient>
+                </defs>
+                <path d="M18 3 L33 30 L3 30 Z" stroke="url(#crest2)" stroke-width="2" fill="none"/>
+                <path d="M18 12 L27 27 L9 27 Z" fill="url(#crest2)"/>
+              </svg>
+            </div>
+            <div class="brand-name">
+              <span class="top">END GAME</span>
+              <span class="sub">ESPORTS</span>
+            </div>
+          </div>
+          <div class="tagline">Competitively United</div>
+          <p>Africa's premier gaming community. Built in Lagos. Played everywhere on the continent.</p>
+          <div class="socials">
+            <a href="#" class="soc">X</a>
+            <a href="#" class="soc">IG</a>
+            <a href="#" class="soc">YT</a>
+            <a href="#" class="soc">TW</a>
+            <a href="#" class="soc">DC</a>
+          </div>
+        </div>
+        <div class="foot-col">
+          <h5>Play</h5>
+          <a href="#">Tournaments</a>
+          <a href="#">Ladders</a>
+          <a href="#">Scrims</a>
+          <a href="#">Rankings</a>
+        </div>
+        <div class="foot-col">
+          <h5>Learn</h5>
+          <a href="#">Coaching</a>
+          <a href="#">Guides</a>
+          <a href="#">VOD Reviews</a>
+          <a href="#">Academy</a>
+        </div>
+        <div class="foot-col">
+          <h5>Community</h5>
+          <a href="#">Discord</a>
+          <a href="#">Forums</a>
+          <a href="#">Teams</a>
+          <a href="#">Streamers</a>
+        </div>
+        <div class="foot-col">
+          <h5>Company</h5>
+          <a href="#">About</a>
+          <a href="#">Careers</a>
+          <a href="#">Press</a>
+          <a href="#">Contact</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div>© 2026 End Game Esports · Lagos, Nigeria</div>
+        <div>Privacy · Terms · Cookies</div>
+      </div>
+    </div>
+  </footer>
+
+</div>
+
+</body>
+</html>
